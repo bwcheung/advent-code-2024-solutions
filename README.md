@@ -6,4 +6,5 @@ using nodejs
 # How to run
 
 1. Install nodejs following the official instructions from [https://nodejs.org/en/download](https://nodejs.org/en/download)
-2. with the input files and solution file in the same folder run 'node solution.js'
+2. Clone repo and go into the folder
+3. run "node solution.js"
